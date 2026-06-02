@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cabbage.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 2.4
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cabbage.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -5
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cabbage.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 36
+  }
+]

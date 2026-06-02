@@ -1,0 +1,17 @@
+{
+  "Type": "Content",
+  "TextureSize": 32,
+  "Name": "Farming Revamped",
+  "Version": "1.0.3",
+  "Description": "A mod to make farming more challenging and realistic.",
+  "Website": "",
+  "ModID": "farmingrevamped",
+  "Authors": [
+    "8eiosMpyras"
+  ],
+  "Contributors": ["Sismad"],
+  "Side": "Universal",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true,
+  "Dependencies": {}
+}

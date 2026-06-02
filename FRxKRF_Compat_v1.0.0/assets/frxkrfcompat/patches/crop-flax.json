@@ -1,0 +1,16 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/flax.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.5
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/flax.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 24
+  }
+]

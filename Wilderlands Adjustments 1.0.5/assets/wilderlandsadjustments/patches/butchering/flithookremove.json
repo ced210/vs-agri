@@ -1,0 +1,9 @@
+[
+	{
+		"file": "butchering:recipes/knapping/flint-hook.json",
+		"op": "add",
+		"path": "/enabled",
+		"value": "false",
+		"dependsOn": [ { "modid": "butchering" } ]
+	}
+]

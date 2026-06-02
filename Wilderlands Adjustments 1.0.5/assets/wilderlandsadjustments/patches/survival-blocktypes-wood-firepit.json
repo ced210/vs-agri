@@ -1,0 +1,30 @@
+[
+  {
+    "op": "replace",
+    "path": "/dropsByType/firepit-construct1/1/code",
+    "value": "stick",
+    "file": "game:blocktypes/wood/firepit.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/firepit-construct2/1/code",
+    "value": "stick",
+    "file": "game:blocktypes/wood/firepit.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/firepit-construct3/1/code",
+    "value": "stick",
+    "file": "game:blocktypes/wood/firepit.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/firepit-construct4/1/code",
+    "value": "stick",
+    "file": "game:blocktypes/wood/firepit.json",
+    "side": "Server"
+  }
+]

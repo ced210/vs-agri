@@ -1,0 +1,18 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3,
+    "file": "floralzoneseastasiaticregion:blocktypes/plant/fuki.json",
+    "dependsOn": [{"modid": "floralzoneseastasiaticregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4,
+    "file": "floralzoneseastasiaticregion:blocktypes/plant/spongegourd.json",
+    "dependsOn": [{"modid": "floralzoneseastasiaticregion"}],
+    "side": "server"
+  }
+]

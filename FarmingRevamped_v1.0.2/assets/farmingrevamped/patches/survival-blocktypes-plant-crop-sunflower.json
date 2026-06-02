@@ -1,0 +1,49 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 32,
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.2,
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.2,
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-12/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-12/0/quantity/avg",
+    "value": 4,
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-12/1/quantity/var",
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-12/1/quantity/avg",
+    "value": 2,
+    "file": "game:blocktypes/plant/crop/sunflower.json"
+  }
+]

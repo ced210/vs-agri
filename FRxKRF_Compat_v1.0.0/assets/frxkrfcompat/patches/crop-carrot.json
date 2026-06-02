@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 2.8
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 30
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 32
+  }
+]

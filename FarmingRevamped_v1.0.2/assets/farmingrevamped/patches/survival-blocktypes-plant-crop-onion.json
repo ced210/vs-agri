@@ -1,0 +1,155 @@
+[
+  {
+    "op": "remove",
+    "path": "/shapeByType",
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "remove",
+    "path": "/textures",
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "file": "game:blocktypes/plant/crop/onion.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-1": {
+        "base": "farmingrevamped:block/plant/crop/onion/stage1"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/onion.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-2": {
+        "base": "farmingrevamped:block/plant/crop/onion/stage2"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/onion.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-3": {
+        "base": "farmingrevamped:block/plant/crop/onion/stage3"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/onion.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-4": {
+        "base": "farmingrevamped:block/plant/crop/onion/stage4"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/onion.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-8": {
+        "base": "farmingrevamped:block/plant/crop/onion/stage8"
+      }
+    }
+  },
+  {
+    "op": "add",
+    "path": "/shape",
+    "value": {
+      "base": "block/plant/crop/onion/stage{stage}"
+    },
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/foodTags",
+    "value": [
+      "nibbleCrop"
+    ],
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "remove",
+    "path": "/cropProps/coldDamageBelow",
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 35,
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/growthStages",
+    "value": 8,
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4,
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/1/states/-",
+    "value": "8",
+    "file": "game:blocktypes/plant/crop/onion.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+      "*-8": [
+        {
+          "type": "item",
+          "code": "game:seeds-onion",
+          "quantity": {
+            "avg": 20
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 4
+          }
+        }
+      ],
+      "*-7": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 2
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:vegetable-onion",
+          "quantity": {
+            "avg": 26
+          }
+        }
+      ],
+      "*": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 0.2
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/crop/onion.json"
+  }
+]

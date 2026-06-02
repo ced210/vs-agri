@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 125,
+    "file": "game:blocktypes/wood/woodtyped/plankstairs.json",
+    "side": "Server"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/spelt.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4.0
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/spelt.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -15
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/spelt.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 35
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/spelt.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 20
+  }
+]

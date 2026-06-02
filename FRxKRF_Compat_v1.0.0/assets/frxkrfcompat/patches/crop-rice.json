@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rice.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 5.0
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rice.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 48
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rice.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 30
+  }
+]

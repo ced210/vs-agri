@@ -1,0 +1,12 @@
+{
+    "type": "code",
+    "modid": "wilderlandsadjustments",
+    "name": "Wilderlands Adjustments",
+    "authors": [ "Thalius" ],
+    "Contributors": [ "Zach2039" ],
+    "description": "Contains a number of configurable features and adjustments to the base game. Designed with use on the Wilderlands servers in mind.",
+    "version": "1.0.5",
+    "dependencies": {
+        "game": ""
+    }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -5,
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  },
+  {
+    "file": "game:blocktypes/plant/crop/cabbage.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-13": {
+        "base": "farmingrevamped:block/plant/crop/cabbage/stage13"
+      }
+    }
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/growthStages",
+    "value": 13,
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 36,
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 2.4,
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/1/states/-",
+    "value": "13",
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+      "*-13": [
+        {
+          "type": "item",
+          "code": "game:seeds-cabbage",
+          "quantity": {
+            "avg": 20
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 6
+          }
+        }
+      ],
+      "*-12": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 4
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:vegetable-cabbage",
+          "quantity": {
+            "avg": 1
+          }
+        }
+      ],
+      "*": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 2
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/crop/cabbage.json"
+  }
+]

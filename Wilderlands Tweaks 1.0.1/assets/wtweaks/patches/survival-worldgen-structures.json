@@ -1,0 +1,23 @@
+[
+  {
+    "op": "replace",
+    "path": "/structures/19/minGroupDistance",
+    "value": 11000,
+    "file": "game:worldgen/structures.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/structures/20/minGroupDistance",
+    "value": 12500,
+    "file": "game:worldgen/structures.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/structures/21/minGroupDistance",
+    "value": 15000,
+    "file": "game:worldgen/structures.json",
+    "side": "Server"
+  }
+]

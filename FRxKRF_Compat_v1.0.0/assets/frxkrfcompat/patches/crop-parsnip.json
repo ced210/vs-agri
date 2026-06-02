@@ -1,0 +1,30 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/parsnip.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.7
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/parsnip.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -12
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/parsnip.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 28
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/parsnip.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 17
+  }
+]

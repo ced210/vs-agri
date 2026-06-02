@@ -1,0 +1,268 @@
+[
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-blackbronze",
+    "value": 1700,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-copper",
+    "value": 300,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-gold",
+    "value": 150,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-iron",
+    "value": 2200,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-meteoriciron",
+    "value": 2400,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-silver",
+    "value": 150,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-steel",
+    "value": 5000,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/durabilitybytype/shovel-tinbronze",
+    "value": 350,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-andesite/gravel",
+    "value": 2.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-andesite/soil",
+    "value": 6.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-basalt/gravel",
+    "value": 2.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-basalt/soil",
+    "value": 6.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-bismuthbronze/soil",
+    "value": 7,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-blackbronze/gravel",
+    "value": 4.7,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-blackbronze/soil",
+    "value": 7.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-chert/gravel",
+    "value": 2.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-chert/soil",
+    "value": 6.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-copper/gravel",
+    "value": 3.6,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-copper/soil",
+    "value": 6.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-flint/gravel",
+    "value": 3.1,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-flint/soil",
+    "value": 6.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-gold/gravel",
+    "value": 1.6,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-gold/sand",
+    "value": 3.4,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-gold/soil",
+    "value": 5.4,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-granite/gravel",
+    "value": 2.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-granite/soil",
+    "value": 6.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-iron/gravel",
+    "value": 4.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-iron/soil",
+    "value": 8.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-meteoriciron/soil",
+    "value": 9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-obsidian/gravel",
+    "value": 3.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-obsidian/soil",
+    "value": 6,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-peridotite/gravel",
+    "value": 2.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-peridotite/soil",
+    "value": 6.2,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-silver/gravel",
+    "value": 1.6,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-silver/sand",
+    "value": 3.4,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-silver/soil",
+    "value": 5.4,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-steel/soil",
+    "value": 9.5,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/miningspeedbytype/shovel-tinbronze/soil",
+    "value": 7.9,
+    "file": "game:itemtypes/tool/shovel.json",
+    "side": "Server"
+  }
+]

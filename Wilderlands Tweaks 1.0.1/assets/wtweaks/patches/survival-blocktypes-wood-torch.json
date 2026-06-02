@@ -1,0 +1,30 @@
+[
+  {
+    "op": "replace",
+    "path": "/attributes/transientPropsbyType/*-basic-lit-*/inGameHours",
+    "value": "6",
+    "file": "game:blocktypes/wood/torch.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/attributes/transientPropsbyType/*-cloth-lit-*/inGameHours",
+    "value": "9",
+    "file": "game:blocktypes/wood/torch.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/attributes/transientPropsbyType/*-crude-lit-*/inGameHours",
+    "value": "3",
+    "file": "game:blocktypes/wood/torch.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsbyType/*-lit-up/burnDuration",
+    "value": 56,
+    "file": "game:blocktypes/wood/torch.json",
+    "side": "Server"
+  }
+]

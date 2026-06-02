@@ -1,0 +1,26 @@
+[
+	{
+		"file": "butchering:blocktypes/butchertable.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butchertable-primitive-*",
+		"value": 1.2,
+
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butchertable.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butchertable-simple-*",
+		"value": 1.8,
+
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butchertable.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butchertable-advanced-*",
+		"value": 2,
+
+		"dependsOn": [ { "modid": "butchering" } ]
+	}
+]

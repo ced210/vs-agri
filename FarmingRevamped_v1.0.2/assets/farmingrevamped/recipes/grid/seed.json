@@ -1,0 +1,147 @@
+[
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-amaranth",
+        "quantity": 1
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-amaranth",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-flax"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-flax",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-rice"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-rice",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-rye"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-rye",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-spelt"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-spelt",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:grain-sunflower"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-sunflower",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:legume-soybean"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-soybean",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "item",
+        "code": "game:legume-peanut"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-peanut",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "V",
+    "ingredients": {
+      "V": {
+        "type": "block",
+        "code": "game:pineapple"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-pineapple",
+      "quantity": 12
+    }
+  }
+]

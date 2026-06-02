@@ -1,0 +1,16 @@
+[
+  {
+    "op": "add",
+    "path": "/maxstacksize",
+    "value": 16,
+    "file": "game:blocktypes/soil/farmland.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/resistance",
+    "value": 5.5,
+    "file": "game:blocktypes/soil/farmland.json",
+    "side": "Server"
+  }
+]

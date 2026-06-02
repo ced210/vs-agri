@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 56,
+    "file": "game:blocktypes/wax/wildbeehive.json",
+    "side": "Server"
+  }
+]

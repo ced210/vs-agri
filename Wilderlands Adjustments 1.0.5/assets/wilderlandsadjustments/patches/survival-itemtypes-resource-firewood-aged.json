@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/attributes/firepitConstructable",
+    "value": false,
+    "file": "game:itemtypes/resource/firewood-aged.json",
+    "side": "Server"
+  }
+]

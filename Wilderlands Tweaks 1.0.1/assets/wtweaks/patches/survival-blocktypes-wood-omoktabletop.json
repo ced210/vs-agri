@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 45,
+    "file": "game:blocktypes/wood/omoktabletop.json",
+    "side": "Server"
+  }
+]

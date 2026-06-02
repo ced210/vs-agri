@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 350,
+    "file": "game:blocktypes/wood/chest-trunk.json",
+    "side": "Server"
+  }
+]

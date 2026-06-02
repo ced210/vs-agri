@@ -1,0 +1,16 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/sunflower.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.2
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/sunflower.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 32
+  }
+]

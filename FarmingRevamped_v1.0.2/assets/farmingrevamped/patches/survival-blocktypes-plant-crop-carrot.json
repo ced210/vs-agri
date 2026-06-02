@@ -1,0 +1,148 @@
+[
+  {
+    "op": "remove",
+    "path": "/shapeByType",
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "remove",
+    "path": "/textures",
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-1": {
+        "base": "farmingrevamped:block/plant/crop/carrot/stage1"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-2": {
+        "base": "farmingrevamped:block/plant/crop/carrot/stage2"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-3": {
+        "base": "farmingrevamped:block/plant/crop/carrot/stage3"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-4": {
+        "base": "farmingrevamped:block/plant/crop/carrot/stage4"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/carrot.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-8": {
+        "base": "farmingrevamped:block/plant/crop/carrot/stage8"
+      }
+    }
+  },
+  {
+    "op": "add",
+    "path": "/shape",
+    "value": {
+      "base": "block/plant/crop/carrot/stage{stage}"
+    },
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/growthStages",
+    "value": 8,
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 30,
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 32,
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 2.8,
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/1/states/-",
+    "value": "8",
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+      "*-8": [
+        {
+          "type": "item",
+          "code": "game:seeds-carrot",
+          "quantity": {
+            "avg": 20
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 4
+          }
+        }
+      ],
+      "*-7": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 2
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:vegetable-carrot",
+          "quantity": {
+            "avg": 16
+          }
+        }
+      ],
+      "*": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 0.2
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/crop/carrot.json"
+  }
+]

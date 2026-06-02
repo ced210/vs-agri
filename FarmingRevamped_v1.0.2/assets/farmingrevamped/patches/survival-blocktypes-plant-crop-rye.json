@@ -1,0 +1,66 @@
+[
+  {
+    "op": "remove",
+    "path": "/attributes/foodTags",
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -40,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 25,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 12,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.7,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.2,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-9/0/code",
+    "value": "game:drygrass",
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-9/0/quantity/avg",
+    "value": 4,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-9/1/quantity/var",
+    "file": "game:blocktypes/plant/crop/rye.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-9/1/quantity/avg",
+    "value": 1.5,
+    "file": "game:blocktypes/plant/crop/rye.json"
+  }
+]

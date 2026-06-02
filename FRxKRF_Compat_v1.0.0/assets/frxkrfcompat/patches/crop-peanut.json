@@ -1,0 +1,16 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/peanut.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4.0
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/peanut.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 45
+  }
+]

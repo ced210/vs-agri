@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cassava.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 6.0
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cassava.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": 10
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/cassava.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 48
+  }
+]

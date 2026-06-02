@@ -1,0 +1,56 @@
+[
+  {
+    "op": "replace",
+    "path": "/dropsByType/*",
+    "value": [
+      {
+        "type": "item",
+        "code": "drygrass",
+        "quantity": {
+          "avg": 1
+        }
+      },
+      {
+        "type": "item",
+        "code": "drygrass",
+        "quantity": {
+          "avg": 1,
+          "var": 2
+        },
+        "tool": "knife"
+      },
+      {
+        "type": "item",
+        "code": "drygrass",
+        "quantity": {
+          "avg": 1,
+          "var": 3
+        },
+        "tool": "scythe"
+      }
+    ],
+    "file": "game:blocktypes/plant/tallgrass.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/resistanceByType/*",
+    "value": 2,
+    "file": "game:blocktypes/plant/tallgrass.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/resistanceByType/*-snow2",
+    "value": 3,
+    "file": "game:blocktypes/plant/tallgrass.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/resistanceByType/*-snow3",
+    "value": 4,
+    "file": "game:blocktypes/plant/tallgrass.json",
+    "side": "Server"
+  }
+]

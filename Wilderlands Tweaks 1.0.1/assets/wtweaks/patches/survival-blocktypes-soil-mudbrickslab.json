@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/resistance",
+    "value": 10,
+    "file": "game:blocktypes/soil/mudbrickslab.json",
+    "side": "Server"
+  }
+]

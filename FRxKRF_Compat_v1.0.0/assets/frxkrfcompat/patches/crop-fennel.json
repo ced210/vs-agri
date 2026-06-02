@@ -1,0 +1,9 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/fennel.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.0
+  }
+]

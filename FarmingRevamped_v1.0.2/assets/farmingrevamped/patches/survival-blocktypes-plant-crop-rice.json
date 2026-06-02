@@ -1,0 +1,60 @@
+[
+  {
+    "op": "remove",
+    "path": "/attributes/foodTagsByType",
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 48,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 30,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 5,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.2,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-10/0/code",
+    "value": "game:drygrass",
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-10/0/quantity/avg",
+    "value": 4,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-10/1/quantity/var",
+    "file": "game:blocktypes/plant/crop/rice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-10/1/quantity/avg",
+    "value": 2,
+    "file": "game:blocktypes/plant/crop/rice.json"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 90,
+    "file": "game:blocktypes/wood/agedwallpaperplanks.json",
+    "side": "Server"
+  }
+]

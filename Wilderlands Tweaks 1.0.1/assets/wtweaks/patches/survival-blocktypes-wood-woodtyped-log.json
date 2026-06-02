@@ -1,0 +1,72 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/*/burnDuration",
+    "value": 540,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-acacia-*/burnDuration",
+    "value": 668,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-aged-*/burnDuration",
+    "value": 300,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-birch-*/burnDuration",
+    "value": 585,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-ebony-*/burnDuration",
+    "value": 825,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-kapok-*/burnDuration",
+    "value": 353,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-maple-*/burnDuration",
+    "value": 593,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-oak-*/burnDuration",
+    "value": 735,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-pine-*/burnDuration",
+    "value": 450,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustiblePropsByType/log-*-redwood-*/burnDuration",
+    "value": 540,
+    "file": "game:blocktypes/wood/woodtyped/log.json",
+    "side": "Server"
+  }
+]

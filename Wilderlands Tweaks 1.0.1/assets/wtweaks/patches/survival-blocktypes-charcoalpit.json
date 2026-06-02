@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 110,
+    "file": "game:blocktypes/charcoalpit.json",
+    "side": "Server"
+  }
+]

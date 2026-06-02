@@ -1,0 +1,24 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/craftingResults/5",
+    "value": {
+      "type": "item",
+      "code": "wilderlandsadjustments:scrappickaxe",
+      "quantity": 1
+    },
+    "file": "game:itemtypes/resource/scrapweaponkit.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/craftingResults/6",
+    "value": {
+      "type": "item",
+      "code": "wilderlandsadjustments:scrapsaw",
+      "quantity": 1
+    },
+    "file": "game:itemtypes/resource/scrapweaponkit.json",
+    "side": "Server"
+  }
+]

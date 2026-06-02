@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 190,
+    "file": "game:blocktypes/wood/stackedbamboo.json",
+    "side": "Server"
+  }
+]

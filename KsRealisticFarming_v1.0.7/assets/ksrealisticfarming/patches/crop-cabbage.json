@@ -1,0 +1,72 @@
+[
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "add",
+        "path": "/variantgroups/1/states/-",
+        "value": "13"
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "replace",
+        "path": "/cropProps/growthStages",
+        "value": 13
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "replace",
+        "path": "/cropProps/totalGrowthMonths",
+        "value": 1.6
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "addmerge",
+        "path": "/shapeByType",
+        "value": { "*-13": { "base": "ksrealisticfarming:block/plant/crop/cabbage/stage13" }}
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "replace",
+        "path": "/dropsByType",
+        "value":  {
+            "*-11": [
+                { "type": "item", "code": "seeds-cabbage", "quantity": { "avg": 0.0000001 } },
+                { "type": "item", "code": "vegetable-cabbage", "quantity": { "avg": 0.85, "var": 0.1 } }
+            ],
+            "*-12": [
+                { "type": "item", "code": "seeds-cabbage", "quantity": { "avg": 0.2 } },
+                { "type": "item", "code": "vegetable-cabbage", "quantity": { "avg": 2, "var": 0 } }
+            ],
+            "*-13": [
+                { "type": "item", "code": "seeds-cabbage", "quantity": { "avg": 2.2 } },
+                { "type": "item", "code": "plantdebris-leafy", "quantity": { "avg": 2, "var": 0 } }
+            ],
+            "*": [{ "type": "item", "code": "seeds-cabbage", "quantity": { "avg": 0.0000001 } }]
+        }
+    },
+    
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "replace",
+        "path": "/attributes/butterflyFeedByType",
+        "value": {
+			"*-13": true,
+			"*": false
+		}
+    },    
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cabbage",
+        "op": "replace",
+        "path": "/attributes/beeFeedByType",
+        "value": {
+			"*-13": true,
+			"*": false
+		}
+    }
+]

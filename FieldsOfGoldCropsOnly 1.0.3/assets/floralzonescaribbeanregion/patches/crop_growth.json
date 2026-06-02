@@ -1,0 +1,18 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 12,
+    "file": "floralzonescaribbeanregion:blocktypes/plant/blueagave.json",
+    "dependsOn": [{"modid": "floralzonescaribbeanregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 6.5,
+    "file": "floralzonescaribbeanregion:blocktypes/plant/cotton.json",
+    "dependsOn": [{"modid": "floralzonescaribbeanregion"}],
+    "side": "server"
+  }
+]

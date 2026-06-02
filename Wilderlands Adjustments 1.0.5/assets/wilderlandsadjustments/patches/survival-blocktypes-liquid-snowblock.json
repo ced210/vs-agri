@@ -1,0 +1,16 @@
+[
+  {
+    "op": "add",
+    "path": "/behaviors/0",
+    "value": {
+      "name": "UnstableFalling",
+      "properties": {
+        "fallSound": "game:block/snow",
+        "fallSideways": true,
+        "fallSidewaysChance": 0.02
+      }
+    },
+    "file": "game:blocktypes/liquid/snowblock.json",
+    "side": "Server"
+  }
+]

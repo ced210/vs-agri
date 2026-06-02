@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/resistance",
+    "value": 9,
+    "file": "game:blocktypes/soil/clay.json",
+    "side": "Server"
+  }
+]

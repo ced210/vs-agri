@@ -1,0 +1,16 @@
+[
+  {
+    "op": "add",
+    "path": "/behaviors",
+    "value": [
+      {
+        "name": "UnstableFalling",
+        "properties": {
+          "fallSound": "game:block/ice"
+        }
+      }
+    ],
+    "file": "game:blocktypes/liquid/glacierice.json",
+    "side": "Server"
+  }
+]

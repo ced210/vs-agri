@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 360,
+    "file": "game:blocktypes/wood/woodtyped/log-narrow.json",
+    "side": "Server"
+  }
+]

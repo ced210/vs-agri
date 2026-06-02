@@ -1,0 +1,34 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3,
+    "file": "floralzonescosmopolitanregion:blocktypes/plant/bean.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 5,
+    "file": "floralzonescosmopolitanregion:blocktypes/plant/maize.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 8,
+    "file": "floralzonescosmopolitanregion:blocktypes/plant/garlic.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4,
+    "file": "floralzonescosmopolitanregion:blocktypes/plant/sweetpotato.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+  }
+]

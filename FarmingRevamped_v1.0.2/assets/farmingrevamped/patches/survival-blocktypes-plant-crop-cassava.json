@@ -1,0 +1,83 @@
+[
+  {
+    "op": "remove",
+    "path": "/attributes/foodTagsByType/*-3",
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "remove",
+    "path": "/attributes/foodTagsByType/*-4",
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/coldDamageBelow",
+    "value": 10,
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 48,
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 6,
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-8",
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.2,
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-9",
+    "value": [
+      {
+        "type": "item",
+        "code": "game:seeds-cassava",
+        "quantity": {
+          "avg": 4
+        }
+      },
+      {
+        "type": "item",
+        "code": "game:rawcassava-raw",
+        "quantity": {
+          "avg": 32,
+          "var": 2
+        }
+      },
+      {
+        "type": "item",
+        "code": "game:plantdebris-leafy",
+        "quantity": {
+          "avg": 4
+        }
+      },
+      {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": {
+          "avg": 1.2
+        }
+      }
+    ],
+    "file": "game:blocktypes/plant/crop/cassava.json"
+  }
+]

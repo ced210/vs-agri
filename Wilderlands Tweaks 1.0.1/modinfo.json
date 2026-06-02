@@ -1,0 +1,9 @@
+{
+  "type": "content",
+  "modid": "wtweaks",
+  "name": "Wilderlands Tweaks",
+  "authors": ["Thalius"],
+  "description": "Contains a number of alterations to game content, for use on Wilderlands Server.",
+  "version": "1.0.1",
+  "dependencies": {"survival": "*"}
+}

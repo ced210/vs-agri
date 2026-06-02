@@ -1,0 +1,13 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/craftingResults/5",
+    "value": {
+      "type": "item",
+      "code": "wtweaks:scrappickaxe",
+      "quantity": 1
+    },
+    "file": "game:itemtypes/resource/scrapweaponkit.json",
+    "side": "Server"
+  }
+]

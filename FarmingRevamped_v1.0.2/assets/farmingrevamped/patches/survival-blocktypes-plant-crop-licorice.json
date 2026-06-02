@@ -1,0 +1,66 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/coldDamageBelow",
+    "value": 7,
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 45,
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 11,
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-8",
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.2,
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-9",
+    "value": [
+      {
+        "type": "item",
+        "code": "game:seeds-licorice",
+        "quantity": {
+          "avg": 4
+        }
+      },
+      {
+        "type": "item",
+        "code": "game:spice-licorice-raw",
+        "quantity": {
+          "avg": 32,
+          "var": 2
+        }
+      },
+      {
+        "type": "item",
+        "code": "game:plantdebris-leafy",
+        "quantity": {
+          "avg": 4
+        }
+      }
+    ],
+    "file": "game:blocktypes/plant/crop/licorice.json"
+  }
+]

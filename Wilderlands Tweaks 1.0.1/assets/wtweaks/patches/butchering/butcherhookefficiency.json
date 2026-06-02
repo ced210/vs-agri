@@ -1,0 +1,37 @@
+[
+	{
+		"file": "butchering:blocktypes/butcherhook.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butcherhook-copper-*",
+		"value": 1.8,
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butcherhook.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butcherhook-tinbronze-*",
+		"value": 1.8,
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butcherhook.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butcherhook-bismuthbronze-*",
+		"value": 1.8,
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butcherhook.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butcherhook-blackbronze-*",
+		"value": 1.8,
+		"dependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:blocktypes/butcherhook.json",
+		"op": "replace",
+		"path": "/attributes/butcheringEfficiencyByType/butcherhook-iron-*",
+		"value": 2,
+		"dependsOn": [ { "modid": "butchering" } ]
+	}
+]

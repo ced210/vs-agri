@@ -1,0 +1,20 @@
+{
+	"butchering:block-butchertable-advanced-*": "Advanced Butchering Table",
+	"butchering:blockdesc-butchertable-advanced-*": "100% Drops when creature butchered. Tools consumed upon craft. Goes into a backpack slot.",
+	"butchering:block-butchertable-simple-*": "Butchering Table",
+	"butchering:blockdesc-butchertable-simple-*": "90% Drops when creature butchered. Tools consumed upon craft. Goes into a backpack slot.",
+	"butchering:block-butchertable-primitive-*": "Primitive Butchering Table",
+	"butchering:blockdesc-butchertable-primitive-*": "60% Drops when creature butchered. Tools consumed upon craft. Goes into a backpack slot.",
+	"butchering:block-butcherhook-iron-*": "Advanced Skinning Hook",
+	"butchering:blockdesc-butcherhook-iron-*": "100% Drops when creature skinned",
+	"butchering:block-butcherhook-copper-*": "Copper Skinning Hook",
+	"butchering:blockdesc-butcherhook-copper-*": "90% Drops when creature skinned",
+	"butchering:block-butcherhook-tinbronze-*": "Tin Bronze Skinning Hook",
+	"butchering:blockdesc-butcherhook-tinbronze-*": "90% Drops when creature skinned",
+	"butchering:block-butcherhook-bismuthbronze-*": "Bismuth Bronze Skinning Hook",
+	"butchering:blockdesc-butcherhook-bismuthbronze-*": "90% Drops when creature skinned",
+	"butchering:block-butcherhook-blackbronze-*": "Black Bronze Skinning Hook",
+	"butchering:blockdesc-butcherhook-blackbronze-*": "90% Drops when creature skinned",
+	"item-scrappickaxe": "Scrap Pickaxe",
+	"item-scrapsaw": "Scrap Saw"
+}

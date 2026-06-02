@@ -1,0 +1,73 @@
+[
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "add",
+        "path": "/variantgroups/1/states/-",
+        "value": "10"
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "replace",
+        "path": "/cropProps/growthStages",
+        "value": 10
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "replace",
+        "path": "/cropProps/totalGrowthMonths",
+        "value": 5.1
+    },
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "addmerge",
+        "path": "/shapeByType",
+        "value": { "*-10": { "base": "ksrealisticfarming:block/plant/crop/cassava/stage10" } }
+    },
+   
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "replace",
+        "path": "/dropsByType",
+        "value":  {
+            "*-8": [
+                { "type": "item", "code": "seeds-cassava", "quantity": { "avg": 0.0000001 } },
+                { "type": "item", "code": "rawcassava-raw", "quantity": { "avg": 5, "var": 0.8 } }
+            ],
+            "*-9": [
+                { "type": "item", "code": "seeds-cassava", "quantity": { "avg": 0.2 } },
+                { "type": "item", "code": "rawcassava-raw", "quantity": { "avg": 32, "var": 4 } }
+            ],
+            "*-10": [
+                { "type": "item", "code": "seeds-cassava", "quantity": { "avg": 2.2 } },
+                { "type": "item", "code": "plantdebris-leafy", "quantity": { "avg": 4, "var": 1 } }
+            ],
+            "*": [{ "type": "item", "code": "seeds-cassava", "quantity": { "avg": 0.0000001 } }]
+        }
+    },
+    
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "addmerge",
+        "path": "/attributes/butterflyFeedByType",
+        "value": {
+			"*-10": true,
+			"*": false
+		}
+    },    
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/cassava",
+        "op": "addmerge",
+        "path": "/attributes/beeFeedByType",
+        "value": {
+			"*-10": true,
+			"*": false
+		}
+    }
+]

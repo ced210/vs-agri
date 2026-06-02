@@ -1,0 +1,21 @@
+[
+    {
+        "side": "server",
+        "file": "game:blocktypes/plant/crop/spelt",
+        "op": "replace",
+        "path": "/dropsByType",
+        "value": {
+            "*-8": [
+                { "type": "item", "code": "seeds-spelt", "quantity": { "avg": 0.0000001 } },
+                { "type": "item", "code": "grain-spelt", "quantity": { "avg": 6, "var": 1 } },
+                { "type": "item", "code": "drygrass", "quantity": { "avg": 1 } }
+            ],
+            "*-9": [
+                { "type": "item", "code": "seeds-spelt", "quantity": { "avg": 0.0000001 } },
+                { "type": "item", "code": "grain-spelt", "quantity": { "avg": 12, "var": 2 } },
+                { "type": "item", "code": "drygrass", "quantity": { "avg": 1 } }
+            ],
+            "*": [{ "type": "item", "code": "seeds-spelt", "quantity": { "avg": 0.0000001 } }]
+        }
+    }
+]

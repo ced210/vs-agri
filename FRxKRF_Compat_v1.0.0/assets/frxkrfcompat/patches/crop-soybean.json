@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/soybean.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 4.7
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/soybean.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": 8
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/soybean.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 45
+  }
+]

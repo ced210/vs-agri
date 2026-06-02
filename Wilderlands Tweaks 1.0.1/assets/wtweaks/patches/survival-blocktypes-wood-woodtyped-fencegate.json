@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 75,
+    "file": "game:blocktypes/wood/woodtyped/fencegate.json",
+    "side": "Server"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 150,
+    "file": "game:blocktypes/wood/pan.json",
+    "side": "Server"
+  }
+]

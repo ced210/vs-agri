@@ -1,0 +1,63 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 50,
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 11,
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-11",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-12",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-13",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-14",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "remove",
+    "path": "/dropsByType/*-15",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*/0/quantity/avg",
+    "value": 0.9,
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-16/0/code",
+    "value": "game:plantdebris-leafy",
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType/*-16/0/quantity/avg",
+    "value": 3,
+    "file": "game:blocktypes/plant/crop/pineapple.json"
+  }
+]

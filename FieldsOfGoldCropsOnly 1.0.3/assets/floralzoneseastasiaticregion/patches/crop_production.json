@@ -1,0 +1,49 @@
+[
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-5": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-petasitesjaponicus", "quantity": { "avg": 1.1 }  },
+			{ "type": "item", "code": "floralzoneseastasiaticregion:vegetable-petasitesjaponicus", "quantity": { "avg": 1, "var": 1 }  }
+		],
+		"*-4": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-petasitesjaponicus", "quantity": { "avg": 1.1 }  },
+			{ "type": "item", "code": "floralzoneseastasiaticregion:vegetable-petasitesjaponicus", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-petasitesjaponicus", "quantity": { "avg": 0.7 }  }
+		],
+		"*": []
+	},
+			"file": "floralzoneseastasiaticregion:blocktypes/plant/fuki.json",
+    "dependsOn": [{"modid": "floralzoneseastasiaticregion"}],
+    "side": "server"
+	},
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-7": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-luffaaegyptiaca", "quantity": { "avg": 1.1 }  },
+			{ "type": "item", "code": "floralzoneseastasiaticregion:sponge-luffaaegyptiaca", "quantity": { "avg": 2, "var": 1 }  }
+		],
+		"*-6": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-luffaaegyptiaca", "quantity": { "avg": 1 }  },
+			{ "type": "item", "code": "floralzoneseastasiaticregion:vegetable-luffaaegyptiaca", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*-5": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-luffaaegyptiaca", "quantity": { "avg": 0 }  }
+		],
+		"*-4": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-luffaaegyptiaca", "quantity": { "avg": 0 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzoneseastasiaticregion:seeds-luffaaegyptiaca", "quantity": { "avg": 0.7 }  }
+		]
+	},
+		"file": "floralzoneseastasiaticregion:blocktypes/plant/spongegourd.json",
+    "dependsOn": [{"modid": "floralzoneseastasiaticregion"}],
+    "side": "server"
+	}
+]

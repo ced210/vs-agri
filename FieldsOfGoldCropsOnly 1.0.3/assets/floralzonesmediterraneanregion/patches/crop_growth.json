@@ -1,0 +1,18 @@
+[
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 6,
+    "file": "floralzonesmediterraneanregion:blocktypes/plant/artichoke.json",
+    "dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
+    "side": "server"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 5,
+    "file": "floralzonesmediterraneanregion:blocktypes/plant/horseradish.json",
+    "dependsOn": [{"modid": "floralzonesmediterraneanregion"}],
+    "side": "server"
+  }
+]

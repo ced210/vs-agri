@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/requiredMiningTier",
+    "value": 1,
+    "file": "game:blocktypes/soil/clay.json",
+    "side": "Server"
+  }
+]

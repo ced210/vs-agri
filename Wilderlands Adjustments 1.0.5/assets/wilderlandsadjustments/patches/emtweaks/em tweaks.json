@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/0/enabled",
+    "value": "false",
+    "file": "em:recipes/grid/metalbit.json",
+    "dependsOn": [ { "modid": "em" } ]
+  }
+]

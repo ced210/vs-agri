@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 262,
+    "file": "game:blocktypes/wood/woodtyped/antlermount.json",
+    "side": "Server"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "op": "remove",
+    "path": "/shapeByType",
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "remove",
+    "path": "/textures",
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "file": "game:blocktypes/plant/crop/turnip.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-1": {
+        "base": "farmingrevamped:block/plant/crop/turnip/stage1"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/turnip.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-2": {
+        "base": "farmingrevamped:block/plant/crop/turnip/stage2"
+      }
+    }
+  },
+  {
+    "file": "game:blocktypes/plant/crop/turnip.json",
+    "op": "addMerge",
+    "path": "/shapeByType",
+    "value": {
+      "*-6": {
+        "base": "farmingrevamped:block/plant/crop/turnip/stage6"
+      }
+    }
+  },
+  {
+    "op": "add",
+    "path": "/shape",
+    "value": {
+      "base": "block/plant/crop/turnip/stage{stage}"
+    },
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -8,
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/growthStages",
+    "value": 6,
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 2,
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/1/states/-",
+    "value": "6",
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  },
+  {
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+      "*-6": [
+        {
+          "type": "item",
+          "code": "game:seeds-turnip",
+          "quantity": {
+            "avg": 20
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 4
+          }
+        }
+      ],
+      "*-5": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 2
+          }
+        },
+        {
+          "type": "item",
+          "code": "game:vegetable-turnip",
+          "quantity": {
+            "avg": 14
+          }
+        }
+      ],
+      "*": [
+        {
+          "type": "item",
+          "code": "game:plantdebris-leafy",
+          "quantity": {
+            "avg": 0.2
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/crop/turnip.json"
+  }
+]

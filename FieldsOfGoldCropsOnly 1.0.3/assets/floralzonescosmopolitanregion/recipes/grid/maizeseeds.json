@@ -1,0 +1,15 @@
+[
+  {
+    
+    "ingredientPattern": "A",
+    "enabled": true,
+    "ingredients": {
+      "A": { "type": "Item", "code": "floralzonescosmopolitanregion:grain-zeamays", "quantity": 1}
+    },
+    "name": "grainseedrecipe",
+    "width": 1,
+    "height": 1,
+    "output": {"type": "Item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": 4},
+    "side": "server"
+  }
+]

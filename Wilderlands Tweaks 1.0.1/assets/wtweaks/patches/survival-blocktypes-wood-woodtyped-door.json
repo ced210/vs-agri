@@ -1,0 +1,16 @@
+[
+  {
+    "op": "add",
+    "path": "/maxstacksize",
+    "value": 3,
+    "file": "game:blocktypes/wood/woodtyped/door.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/combustibleProps/burnDuration",
+    "value": 225,
+    "file": "game:blocktypes/wood/woodtyped/door.json",
+    "side": "Server"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/firepitConstructable",
+    "value": true,
+    "file": "game:itemtypes/resource/stick.json",
+    "side": "Server"
+  }
+]

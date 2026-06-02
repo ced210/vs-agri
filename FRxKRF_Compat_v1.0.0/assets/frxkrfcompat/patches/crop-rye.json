@@ -1,0 +1,30 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rye.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.7
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rye.json",
+    "op": "add",
+    "path": "/cropProps/coldDamageBelow",
+    "value": -40
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rye.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 25
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/rye.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 12
+  }
+]

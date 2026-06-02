@@ -1,0 +1,15 @@
+{
+  "Type": "Content",
+  "Name": "FR x KRF Compatibility",
+  "Version": "1.0.0",
+  "Description": "Applies FarmingRevamped growth times and climate resistances on top of KsRealisticFarming. Requires both mods to be installed.",
+  "ModID": "frxkrfcompat",
+  "Authors": [],
+  "Side": "Universal",
+  "RequiredOnClient": false,
+  "RequiredOnServer": true,
+  "Dependencies": {
+    "game": "1.0.0",
+    "ksrealisticfarming": "*"
+  }
+}

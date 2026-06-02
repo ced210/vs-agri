@@ -1,0 +1,23 @@
+[
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/amaranth.json",
+    "op": "replace",
+    "path": "/cropProps/totalGrowthMonths",
+    "value": 3.4
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/amaranth.json",
+    "op": "add",
+    "path": "/cropProps/heatDamageAbove",
+    "value": 45
+  },
+  {
+    "side": "server",
+    "file": "game:blocktypes/plant/crop/amaranth.json",
+    "op": "replace",
+    "path": "/cropProps/nutrientConsumption",
+    "value": 12
+  }
+]

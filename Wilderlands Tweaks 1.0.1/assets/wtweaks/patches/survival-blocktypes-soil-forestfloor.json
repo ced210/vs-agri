@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/resistance",
+    "value": 12,
+    "file": "game:blocktypes/soil/forestfloor.json",
+    "side": "Server"
+  }
+]

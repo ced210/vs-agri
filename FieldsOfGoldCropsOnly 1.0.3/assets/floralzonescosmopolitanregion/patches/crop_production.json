@@ -1,0 +1,100 @@
+[
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-7": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-ipomoeabatatas", "quantity": { "avg": 1, "var": 0.02 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:vegetable-ipomoeabatatas", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*-6": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-ipomoeabatatas", "quantity": { "avg": 0 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:vegetable-ipomoeabatatas", "quantity": { "avg": 1.1}  }
+		],
+		"*-5": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-ipomoeabatatas", "quantity": { "avg": 0 }  }
+		],
+		"*-4": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-ipomoeabatatas", "quantity": { "avg": 0 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-ipomoeabatatas", "quantity": { "avg": 0.7 }  }
+		]
+	},
+		"file": "floralzonescosmopolitanregion:blocktypes/plant/sweetpotato.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+	},
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-9": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-phaseolusvulgaris", "quantity": { "avg": 1, "var": 0.02 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:legume-phaseolusvulgaris", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*-8": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-phaseolusvulgaris", "quantity": { "avg": 1, "var": 0.02 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:legume-phaseolusvulgarisimmature", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-phaseolusvulgaris", "quantity": { "avg": 1.1 }  }
+		]
+	},
+		"file": "floralzonescosmopolitanregion:blocktypes/plant/bean.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+	},
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-7": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-alliumsativum", "quantity": { "avg": 1, "var": 0.02 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:vegetable-alliumsativum", "quantity": { "avg": 3, "var": 1 }  }
+		],
+		"*-6": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-alliumsativum", "quantity": { "avg": 0 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:vegetable-alliumsativum", "quantity": { "avg": 1.1}  }
+		],
+		"*-5": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-alliumsativum", "quantity": { "avg": 0 }  }
+		],
+		"*-4": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-alliumsativum", "quantity": { "avg": 0 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-alliumsativum", "quantity": { "avg": 0.7 }  }
+		]
+	},
+		"file": "floralzonescosmopolitanregion:blocktypes/plant/garlic.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+	},
+	{
+    "op": "replace",
+    "path": "/dropsByType",
+    "value": {
+		"*-7": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": { "avg": 0 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:grain-zeamays", "quantity": { "avg": 1.5, "var": 0.5 }  }
+		],
+		"*-6": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": { "avg": 0 }  },
+			{ "type": "item", "code": "floralzonescosmopolitanregion:grain-zeamays", "quantity": { "avg": 0}  }
+		],
+		"*-5": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": { "avg": 0 }  }
+		],
+		"*-4": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": { "avg": 0 }  }
+		],
+		"*": [
+			{ "type": "item", "code": "floralzonescosmopolitanregion:seeds-zeamays", "quantity": { "avg": 0.7 }  }
+		]
+	},
+		"file": "floralzonescosmopolitanregion:blocktypes/plant/maize.json",
+    "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+    "side": "server"
+	}
+]

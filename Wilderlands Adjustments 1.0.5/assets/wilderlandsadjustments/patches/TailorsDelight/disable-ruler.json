@@ -1,0 +1,57 @@
+[
+  {
+    "op": "remove",
+    "path": "/damagedBy",
+    "file": "tailorsdelight:itemtypes/tool/ruler.json",
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "tailorsdelight"
+      }
+    ]
+  },
+  {
+    "op": "remove",
+    "path": "/tool",
+    "file": "tailorsdelight:itemtypes/tool/ruler.json",
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "tailorsdelight"
+      }
+    ]
+  },
+  {
+    "op": "remove",
+    "path": "/attackRange",
+    "file": "tailorsdelight:itemtypes/tool/ruler.json",
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "tailorsdelight"
+      }
+    ]
+  },
+  {
+    "op": "remove",
+    "path": "/tooltierByType",
+    "file": "tailorsdelight:itemtypes/tool/ruler.json",
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "tailorsdelight"
+      }
+    ]
+  },
+  {
+    "op": "remove",
+    "path": "/attackpowerByType",
+    "file": "tailorsdelight:itemtypes/tool/ruler.json",
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "tailorsdelight"
+      }
+    ]
+  }
+]
